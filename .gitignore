@@ -1,0 +1,50 @@
+# Flutter and Dart generated files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+
+# Editors and local files
+.idea/
+.vscode/
+*.iml
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+
+# Native build outputs and machine-specific configuration
+/android/.gradle/
+/android/.kotlin/
+/android/local.properties
+/android/app/build/
+/windows/flutter/ephemeral/
+/windows/flutter/generated_plugin_registrant.cc
+/windows/flutter/generated_plugin_registrant.h
+/windows/flutter/generated_plugins.cmake
+/windows/runner/Debug/
+/windows/runner/Release/
+/windows/runner/Profile/
+
+# Private signing material and packaged builds
+key.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.apk
+*.aab
+*.exe
+*.zip
+
+# Local writing data, history and device settings
+dialogue_studio.json*
+dialogue_studio_projects.json*
+dialogue_project_history.json*
+dialogue_sync_settings.json*
+dialogue_appearance.json*
